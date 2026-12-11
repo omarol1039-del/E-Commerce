@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a e-commerce website for selling products online.">
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--nav start hera-->
+    <i class="fas fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper
+    flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+            <li class="nav_list"><a href="register.html" class="nav_link">Register</a></li>
+            <li class="nav_list"><a href="login.html" class="nav_link">Login</a></li>
+            <li class="nav_list"><a href="product.html" class="nav_link">Product</a></li>
+           
+            <li class="nav_list"><a href="contract.html" class="nav_link">Contract</a></li>
+            <li class="nav_list"><a href="profile.html" class="nav_link">
+                    <img class="profile_icon" src="06heae.png" alt="profile icon"></a></li>
+        </ul>
+        <ul class="nav-lower
+   flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_brand
+        nav_link">Hridoy Electronic & Electric</a>
+            </li>
+            <li class="nav_list"><a href="cart.html" class="nav_link">
+                    <span><i class="fa-solid fa-cart-shopping"></i></span>
+                    cart to products - $ 10.45
+                </a></li>
+        </ul>
+    </nav>
+    <!--nav end hera-->
+    <!--header start hera-->
+    <header class="header">
+        <div class="banner flex-space-around">
+            <marquee class="banner_title" behavior="" direction="">"হৃদয় ইলেকট্রনিক এন্ড ইলেকট্রিক" (Hridoy Electronic &
+                Electric)</marquee>
+            <div class="features flex-space-around">
+
+                <article class="feature
+    flex-center">
+                    <i class="fa-solid fa-truck feature-icon"></i>
+                    <h3>shipping within 7days</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-brands fa-rocketchat feature-icon"></i>
+                    <h3>support 24/10</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-regular fa-credit-card feature-icon"></i>
+                    <h3>safe payment</h3>
+
+                </article>
+
+            </div>
+        </div>
+    </header>
+        <main class="contact-main">
+        <div class="contact-container">
+            <!-- Shop Title & Tagline -->
+            <div class="contact-header">
+                <p class="bismillah">Bismillahir Rahmanir Rahim</p>
+                <h2>Hridoy Electronics & Mobile Servicing</h2>
+                <p>All kinds of mobile repairing, flashing, hardware & software services, and mobile phones & accessories sales.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Left Side: Card Information -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <div>
+                            <h4>Proprietor</h4>
+                            <p>Md. Shamsul Haque Hridoy</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Mobile</h4>
+                            <p><a href="tel:+8801911880313">01911-880313</a> (bKash)</p>
+                            <p><a href="tel:+8801611880313">01611-880313</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Jamiyat Ali Saburun Nesa Complex, Karimganj, Kishoreganj.</p>
+                        </div>
+                    </div>
+
+                    <!-- Facebook Page Button -->
+                    <a href="https://facebook.com" target="_blank" class="fb-link-btn">
+                        <i class="fa-brands fa-facebook-f"></i> Visit Our Facebook Page
+                    </a>
+                </div>
+
+                <!-- Right Side: Contact Form -->
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Mobile Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="repair">Mobile Repair / Servicing</option>
+                                <option value="software">Flashing / Software Work</option>
+                                <option value="purchase">Buy Mobile & Accessories</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message / Problem Details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Write your details here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit-btn">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer
+  flex-space-around">
+        <div class="flex-space-around">
+            <label for="subscribe">Subcribe to Newsletter</label>
+            <input type="email" id="subscribe" name="subscrbe" class="footer_input" placeholder="your email address" />
+            <botton class="btn btn-subscribe">Subscribr
+
+            </botton>
+        </div>
+        <div>
+            <p>
+                &copy; copyright 2026 Hridoy Electronic & Electric
+            </p>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a e-commerce website for selling products online.">
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--nav start hera-->
+    <i class="fas fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper
+    flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+            <li class="nav_list"><a href="register.html" class="nav_link">Register</a></li>
+            <li class="nav_list"><a href="login.html" class="nav_link">Login</a></li>
+            <li class="nav_list"><a href="product.html" class="nav_link">Product</a></li>
+            
+            <li class="nav_list"><a href="contract.html" class="nav_link">Contract</a></li>
+            <li class="nav_list"><a href="profile.html" class="nav_link">
+                    <img class="profile_icon" src="06heae.png" alt="profile icon"></a></li>
+        </ul>
+        <ul class="nav-lower
+   flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_brand
+        nav_link">Hridoy Electronic & Electric</a>
+            </li>
+            <li class="nav_list"><a href="cart.html" class="nav_link">
+                    <span><i class="fa-solid fa-cart-shopping"></i></span>
+                    cart to products - $ 10.45
+                </a></li>
+        </ul>
+    </nav>
+    <!--nav end hera-->
+    <!--header start hera-->
+    <header class="header">
+        <div class="banner flex-space-around">
+            <marquee class="banner_title" behavior="" direction="">"হৃদয় ইলেকট্রনিক এন্ড ইলেকট্রিক" (Hridoy Electronic &
+                Electric)</marquee>
+            <div class="features flex-space-around">
+
+                <article class="feature
+    flex-center">
+                    <i class="fa-solid fa-truck feature-icon"></i>
+                    <h3>shipping within 7days</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-brands fa-rocketchat feature-icon"></i>
+                    <h3>support 24/10</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-regular fa-credit-card feature-icon"></i>
+                    <h3>safe payment</h3>
+
+                </article>
+
+            </div>
+        </div>
+    </header>
+    <!--header end hera-->
+    <!--main start hera-->
+    <main>
+        <div class="sidebar">
+            <section class="categories_section">
+                <h3 class="section_title">Categories</h3>
+                <ul class="list">
+                    <li class="list_item">
+                        <label for="phone">
+                            <input type="checkbox" name="phone" id="phone" value="phone" />Phone
+                        </label>
+                    </li>
+                    <li class="list_item">
+                        <label for="phone-accessories">
+                            <input type="checkbox" name="phone-accessories" id="phone-accessories"
+                                value="phone accessories" />Phone Accessories
+                        </label>
+                    </li>
+                    <li class="list_item">
+                        <label for="electrical-accessories">
+                            <input type="checkbox" name="electrical-accessories" id="electrical-accessories"
+                                value="electrical accessories" />Electrical Accessories
+                        </label>
+                    </li>
+                    <li class="list_item">
+                        <label for="mobile-repairing">
+                            <input type="checkbox" name="mobile-repairing" id="mobile-repairing"
+                                value="mobail repairing tools" />Mobile Repairing Tools
+                        </label>
+                    </li>
+                    <li class="list_item">
+                        <label for="home-appliances">
+                            <input type="checkbox" name="home-appliances" id="home-appliances"
+                                value="home appliances & electronics" />Home Appliances & Electronics
+                        </label>
+                    </li>
+                    <li class="list_item">
+                        <label for="lighting-solutions">
+                            <input type="checkbox" name="lighting-solutions" id="lighting-solutions"
+                                value="lighting solutions" />Lighting Solutions
+                        </label>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="price_section">
+                <h3 class="section_title">Price Range</h3>
+                <ul class="list">
+                    <li class="list_item">
+                        <label for="price1"><input type="radio" name="price" id="price1" value="100,500" />100-500
+                            BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price2"><input type="radio" name="price" id="price2" value="501,2000" />501-2000
+                            BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price3"><input type="radio" name="price" id="price3" value="2001,5000" />2001-5000
+                            BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price4"><input type="radio" name="price" id="price4" value="5001,10000" />5001-10000
+                            BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price5"><input type="radio" name="price" id="price5"
+                                value="10001,15000" />10001-15000 BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price6"><input type="radio" name="price" id="price6"
+                                value="15001,25000" />15001-25000 BDT</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="price7"><input type="radio" name="price" id="price7" value="25000+" />25000+
+                            BDT</label>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="shipping_section">
+                <h3 class="section_title">Shipping Options</h3>
+                <ul class="list">
+                    <li class="list_item">
+                        <label for="free"><input type="radio" name="shipping" id="free" value="standard" />Free</label>
+                    </li>
+                    <li class="list_item">
+                        <label for="paid"><input type="radio" name="shipping" id="paid" value="paid" />Express
+                            Paid</label>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="main-content">
+            <section class="actions flex-space-around">
+                <div class="action_sort">
+                    <label for="sort">Sort by:</label>
+                    <select name="sort" id="sort">
+                        <option value="best_selling">Best Selling</option>
+                        <option value="default">Default</option>
+                        <option value="price_low_high">Price: Low to High</option>
+                        <option value="price_high_low">Price: High to Low</option>
+                        <option value="newest">Newest Arrivals</option>
+                        <option value="rating">Customer Rating</option>
+                        <option value="discount">Discount</option>
+                    </select>
+                </div>
+
+                <div class="action_search">
+                    <input type="text" placeholder="search product" />
+                    <button class="btn">
+                        <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+
+                    </button>
+
+                </div>
+            </section>
+            <!--products section start hera-->
+            <section class="products">
+                <article class="product card">
+                    <div class="badge">
+                        <span>5 in stock</span>
+                        <hr class="hr-design">
+                        <span>5 sold</span>
+                    </div>
+                    <img class="product_img" src="04heae.jpg" alt="product">
+                    <div class="product_body">
+                        <h3 class="product_name">Sony Wireless Over-Ear Headphones (WH-CH700N / WH-CH710N Series)</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Experience crystal-clear sound with these premium wireless hea.......<a href="product.html"
+                                class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">2999 BTD</h4>
+                        <p class="product_rating">
+                            Rating 4.8/5
+
+                        </p>
+                        <button class="btn product_button">Add To Cart
+
+                        </button>
+
+                    </div>
+                </article>
+
+
+
+                <article class="product card">
+                    <div class="badge">
+                        <span>4 in stock</span>
+                        <hr class="hr-design">
+                        <span>9 sold</span>
+                    </div>
+                    <img class="product_img" src="08heae.jpg" alt="JBL Tune 510BT Wireless Headphones">
+                    <div class="product_body">
+                        <h3 class="product_name">JBL Tune 510BT Wireless On-Ear Headphones</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Enjoy deep bass and up to 40 hours of wireless playtime with a lightweight, foldable
+                            design.......<a href="product.html" class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">1999 BDT</h4>
+                        <p class="product_rating">
+                            Rating 4.6/5
+                        </p>
+                        <button class="btn product_button">Add To Cart</button>
+                    </div>
+                </article>
+
+
+
+
+                <article class="product card">
+                    <div class="badge">
+                        <span>5 in stock</span>
+                        <hr class="hr-design">
+                        <span>5 sold</span>
+                    </div>
+                    <img class="product_img" src="20heae.jpg" alt="Lenovo Thinkplus TH10 Wireless Headphones">
+                    <div class="product_body">
+                        <h3 class="product_name">Lenovo Thinkplus TH10 Stereo Wireless Headphones</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Lightweight and comfortable wireless headphones with crisp stereo sound and long battery
+                            backup.......<a href="product.html" class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">999 BDT</h4>
+                        <p class="product_rating">
+                            Rating 4.4/5
+                        </p>
+                        <button class="btn product_button">Add To Cart</button>
+                    </div>
+                </article>
+
+                <article class="product card">
+                    <div class="badge">
+                        <span>7 in stock</span>
+                        <hr class="hr-design">
+                        <span>12 sold</span>
+                    </div>
+                    <img class="product_img" src="11heae.jpg" alt="OnePlus Bullets Wireless Z2 Neckband">
+                    <div class="product_body">
+                        <h3 class="product_name">OnePlus Bullets Wireless Z2 Bluetooth Neckband</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Fast-charging wireless neckband with 12.4mm bass drivers and up to 30 hours of non-stop
+                            music.......<a href="product.html" class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">2499 BDT</h4>
+                        <p class="product_rating">
+                            Rating 4.7/5
+                        </p>
+                        <button class="btn product_button">Add To Cart</button>
+                    </div>
+                </article>
+
+
+
+
+                <article class="product card">
+                    <div class="badge">
+                        <span>8 in stock</span>
+                        <hr class="hr-design">
+                        <span>15 sold</span>
+                    </div>
+                    <img class="product_img" src="24heae.jpg" alt="Oraimo FreePods 4 True Wireless Earbuds">
+                    <div class="product_body">
+                        <h3 class="product_name">Oraimo FreePods 4 Active Noise Cancellation Earbuds</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Experience clear calls and deep bass with active noise cancellation and 35.5-hour battery
+                            life.......<a href="product.html" class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">2250 BDT</h4>
+                        <p class="product_rating">
+                            Rating 4.7/5
+                        </p>
+                        <button class="btn product_button">Add To Cart</button>
+                    </div>
+                </article>
+
+
+
+
+
+                <article class="product card">
+                    <div class="badge">
+                        <span>6 in stock</span>
+                        <hr class="hr-design">
+                        <span>11 sold</span>
+                    </div>
+                    <img class="product_img" src="16heae.jpg" alt="Havit H2590BT Pro Wireless Headphones">
+                    <div class="product_body">
+                        <h3 class="product_name">Havit H2590BT Pro Multi-Function Wireless Headphones</h3>
+                        <p>
+                            <span class="dot black"></span>
+                            <span class="dot green"></span>
+                            <span class="dot skyblu"></span>
+                        </p>
+                        <p class="product_description">
+                            Foldable wireless headphones with FM radio, TF card support, and soft cushioned earcups for
+                            all-day comfort.......<a href="product.html" class="btn btn-view-details">view details</a>
+                        </p>
+                        <h4 class="product_price">1250 BDT</h4>
+                        <p class="product_rating">
+                            Rating 4.5/5
+                        </p>
+                        <button class="btn product_button">Add To Cart</button>
+                    </div>
+                </article>
+                <!--products section end hera-->
+
+                <!--pagination start hera-->
+            </section>
+            <div class="pagination flex-center">
+                <button class="btn btn-pagination">Previous</button>
+                <button class="btn pagination_btn">1</button>
+                <button class="btn pagination_btn">2</button>
+                <button class="btn pagination_btn">3</button>
+                <button class="btn pagination_btn">4</button>
+                <button class="btn pagination_btn">5</button>
+                <button class="btn pagination_btn">6</button>
+                <button class="btn pagination_btn">....</button>
+                <button class="btn pagination_btn">50</button>
+                <button class="btn pagination_btn">Next</button>
+
+            </div>
+            <!--pagination end hera-->
+        </div>
+    </main>
+    <!--main end hera-->
+
+    <!-- footer start hera -->
+    <footer class="footer flex-space-around">
+        <div class="flex-space-around">
+            <label for="subscribe">Subscribe to Newsletter</label>
+            <input type="email" id="subscribe" name="subscribe" class="footer_input" placeholder="your email address" />
+            <button class="btn btn-subscribe">Subscribe</button>
+        </div>
+        <div>
+            <p>&copy; copyright 2026 Hridoy Electronic & Electric</p>
+        </div>
+    </footer>
+    <!-- footer end hera -->
+    <script src="index.js"></script>
+
+</body>
+
+</html>

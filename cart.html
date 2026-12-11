@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a e-commerce website for selling products online.">
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--nav start hera-->
+    <i class="fas fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper
+    flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_link">Home</a></li>
+            <li class="nav_list"><a href="register.html" class="nav_link">Register</a></li>
+            <li class="nav_list"><a href="login.html" class="nav_link">Login</a></li>
+            <li class="nav_list"><a href="product.html" class="nav_link">Product</a></li>
+           
+            <li class="nav_list"><a href="contract.html" class="nav_link">Contract</a></li>
+            <li class="nav_list"><a href="profile.html" class="nav_link">
+                    <img class="profile_icon" src="06heae.png" alt="profile icon"></a></li>
+        </ul>
+        <ul class="nav-lower
+   flex-space-around">
+            <li class="nav_list"><a href="index.html" class="nav_brand
+        nav_link">Hridoy Electronic & Electric</a>
+            </li>
+            <li class="nav_list"><a href="cart.html" class="nav_link">
+                    <span><i class="fa-solid fa-cart-shopping"></i></span>
+                    cart to products - $ 10.45
+                </a></li>
+        </ul>
+    </nav>
+    <!--nav end hera-->
+    <!--header start hera-->
+    <header class="header">
+        <div class="banner flex-space-around">
+            <marquee class="banner_title" behavior="" direction="">"হৃদয় ইলেকট্রনিক এন্ড ইলেকট্রিক" (Hridoy Electronic &
+                Electric)</marquee>
+            <div class="features flex-space-around">
+
+                <article class="feature
+    flex-center">
+                    <i class="fa-solid fa-truck feature-icon"></i>
+                    <h3>shipping within 7days</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-brands fa-rocketchat feature-icon"></i>
+                    <h3>support 24/10</h3>
+
+                </article>
+                <article class="feature
+flex-center">
+                    <i class="fa-regular fa-credit-card feature-icon"></i>
+                    <h3>safe payment</h3>
+
+                </article>
+
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="cart-wrapper">
+
+            <!-- বাম পাশ: প্রোডাক্ট লিস্ট -->
+            <div class="cart_items">
+
+                <!-- হেডিং কার্ড -->
+                <div class="cart_item-heading card">
+                    <h2>Shopping Cart [2 items]</h2>
+                    <div class="cart_items-action">
+                        <label for="select">
+                            <input type="checkbox" name="select" id="select"> Select all items
+                        </label>
+                        <button class="icon-btn"><i class="fas fa-trash"></i></button>
+                        <button class="shop-btn">SHOP MORE</button>
+                    </div>
+                </div>
+
+                <!-- প্রোডাক্ট ১ -->
+                <div class="cart_item card">
+                    <input type="checkbox" name="ok1" id="ok1">
+                    <img src="11heae.jpg" alt="OnePlus Neckband" class="cart_item-img">
+                    <div class="cart_items-description">
+                        <h3 class="product_name">OnePlus Bullets Wireless Z2 Bluetooth Neckband</h3>
+                        <h4 class="product_price">Price: 2499.00 BDT</h4>
+                        <p class="cart_item-shipping">Free Shipping</p>
+                    </div>
+                    <div class="cart_item-actions">
+                        <button class="icon-btn"><i class="fas fa-trash"></i></button>
+                        <div class="qty-box">
+                            <button class="icon-btn"><i class="fas fa-plus"></i></button>
+                            <span>2</span>
+                            <button class="icon-btn"><i class="fas fa-minus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- প্রোডাক্ট ২ -->
+                <div class="cart_item card">
+                    <input type="checkbox" name="ok2" id="ok2">
+                    <img src="04heae.jpg" alt="Sony Headphones" class="cart_item-img">
+                    <div class="cart_items-description">
+                        <h3 class="product_name">Sony Wireless Over-Ear Headphones (WH-CH700N / WH-CH710N Series)</h3>
+                        <h4 class="product_price">Price: 2999.00 BDT</h4>
+                        <p class="cart_item-shipping">Free Shipping</p>
+                    </div>
+                    <div class="cart_item-actions">
+                        <button class="icon-btn"><i class="fas fa-trash"></i></button>
+                        <div class="qty-box">
+                            <button class="icon-btn"><i class="fas fa-plus"></i></button>
+                            <span>1</span>
+                            <button class="icon-btn"><i class="fas fa-minus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ডান পাশ: পেমেন্ট সামারি এবং পেমেন্ট মেথড -->
+            <div class="cart_payment">
+
+                <!-- পেমেন্ট সামারি -->
+                <div class="cart_payment-summary card">
+                    <h2>Payment Summary</h2>
+                    <div class="summary-line">
+                        <p>subtotal:</p>
+                        <p>7997.00 BDT</p>
+                    </div>
+                    <div class="summary-line">
+                        <p>Shipping Cost:</p>
+                        <p>Free</p>
+                    </div>
+                    <div class="summary-line">
+                        <p>Total Cost:</p>
+                        <p>7997.00 BDT</p>
+                    </div>
+                    <button class="pay-now-btn">PAY NOW</button>
+                </div>
+
+                <!-- পেমেন্ট মেথড (বিকাশ, নগদ, রকেট) -->
+                <div class="cart_payment-method card">
+                    <h2>Payment Methods</h2>
+                    <div class="payment-logos">
+                        <label class="logo-box">
+                            <input type="radio" name="pay_method" value="bkash" checked>
+                            <img src="https://freelogopng.com" alt="bKash">
+                        </label>
+                        <label class="logo-box">
+                            <input type="radio" name="pay_method" value="nagad">
+                            <img src="https://freelogopng.com" alt="Nagad">
+                        </label>
+                        <label class="logo-box">
+                            <input type="radio" name="pay_method" value="rocket">
+                            <img src="https://seeklogo.com" alt="Rocket">
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+    <footer class="footer
+  flex-space-around">
+        <div class="flex-space-around">
+            <label for="subscribe">Subcribe to Newsletter</label>
+            <input type="email" id="subscribe" name="subscrbe" class="footer_input" placeholder="your email address" />
+            <botton class="btn btn-subscribe">Subscribr
+
+            </botton>
+        </div>
+        <div>
+            <p>
+                &copy; copyright 2026 Hridoy Electronic & Electric
+            </p>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>
