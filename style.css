@@ -1095,64 +1095,173 @@ a[href^="mailto:"]:hover {
 }
 /*contract end hera*/
 
-/* মোবাইল ও ট্যাবলেট স্ক্রিনের জন্য রেসপন্সিভ ডিজাইন */
-@media (max-width: 768px) {
-  .product-details {
-    flex-direction: column;
-    text-align: left;
-  }
 
-  .product-details-left img {
-    max-width: 250px;
-  }
-}
-@media (max-width: 768px) {
-  .cart-wrapper {
-    flex-direction: column;
-  }
-  .cart_payment {
-    margin-top: 0;
-    width: 100%;
-  }
-  .cart_items {
-    width: 100%;
-  }
-  .cart_item {
-    flex-wrap: wrap;
-  }
-  .cart_item-img {
-    width: 120px;
-    height: 90px;
-  }
-}
+/* =========================================
+   Mobile & Tablet Responsive Code (All Pages)
+   ========================================= */
 
-
-/*footer end hera*/
-
- @media(max-width:992px){
-    .flex-space-around{
-        flex-direction:column;
+@media (max-width: 992px) {
+    /* নেভিগেশন ও মেনু আইকন */
+    .flex-space-around {
+        flex-direction: column;
         gap: 1rem;
         padding: 1rem 0;
-
-    }
-    .header{
-        height: 100vh;
     }
 
-#menu-icon{
-    display: block;
-    text-align: center;
-    margin: 1rem 0;
-    cursor: pointer;
+    #menu-icon {
+        display: block;
+        text-align: center;
+        margin: 1rem 0;
+        cursor: pointer;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    /* হেডার ও ব্যানার */
+    .header {
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    .banner_title {
+        font-size: 2.2rem;
+    }
+
+    .features {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .feature {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    /* সাইডবার এবং মেইন কন্টেন্ট নিচে নিচে বসবে */
+    main {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 1rem;
+        margin: 1rem auto;
+    }
+
+    /* ট্যাবলেটে ২ কলামে প্রোডাক্ট দেখাবে */
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 1rem;
+        gap: 1.5rem;
+    }
 }
-.hidden{
-    display: none;
+
+@media (max-width: 768px) {
+    /* প্রোডাক্ট ডিটেইলস পেজ */
+    .product-details {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .product-details-left img {
+        max-width: 250px;
+    }
+
+    /* শপিং কার্ট পেজ */
+    .cart-wrapper {
+        flex-direction: column;
+    }
+
+    .cart_payment {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .cart_items {
+        width: 100%;
+    }
+
+    .cart_item {
+        flex-wrap: wrap;
+    }
+
+    .cart_item-img {
+        width: 120px;
+        height: 90px;
+    }
+
+    /* কন্টাক্ট পেজ */
+    .contact-info {
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    /* রেজিস্টার ও লগইন কার্ড */
+    .register .card {
+        width: 95%;
+        max-width: 400px;
+    }
+
+    .form-control {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .form-control label,
+    .form-control input,
+    .form-control textarea {
+        width: 100%;
+    }
 }
- }
-  @media(max-width:768px){
-    
- }
-  @media(max-width:600px){
-    
- }
+
+@media (max-width: 600px) {
+    body {
+        padding: 5px;
+    }
+
+    /* মোবাইলে ১ কলামে বড় করে প্রোডাক্ট কার্ড দেখাবে */
+    .products {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        padding: 0.5rem;
+    }
+
+    .banner_title {
+        font-size: 1.7rem;
+    }
+
+    /* Sort by এবং Search বক্স মোবাইলে ঠিকমতো বসানো */
+    .action_sort {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .action_search {
+        display: flex;
+        width: 100%;
+    }
+
+    .action_search input {
+        width: 100%;
+    }
+
+    /* পেজিনেশন বাটন (Previous 1 2 3...) যাতে স্ক্রিনের বাইরে না যায় */
+    .pagination {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    /* ফুটার ইনপুট ও বাটন */
+    .footer_input {
+        width: 90%;
+    }
+}
